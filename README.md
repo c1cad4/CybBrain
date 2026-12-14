@@ -1,21 +1,13 @@
+[**◈ C1CAD4**](https://github.com/c1cad4)　/　`MEMORY`　/　`DESIGN`
+
 # CybBrain
 
-Долговременная память, граф знаний, обучение и накопление опыта.
+**Trace a conclusion back to its observations.**
 
-## Статус
+**Proposal** · Link a claim to dated observations and keep corrections as new records.
 
-Архитектурный проект: реализация этого компонента ещё не создана.
-Название и описание определяют направление, но не подтверждают готовую возможность.
+**First test** · Correct a hive temperature. A current query should return the correction while a historical query still explains the original reading.
 
-## Место в системе
+---
 
-[Границы подсистем](https://github.com/c1cad4/cybOS/blob/main/docs/NEW_COMPONENTS.md)
-поясняют связь с существующими модулями. Рабочая вертикаль агентов и памяти
-находится в [CybCore](https://github.com/c1cad4/CybCore).
-
-## Критерии следующей реализации
-
-- Явный контракт входных данных, результатов и ошибок.
-- Сквозной сценарий с существующим интегратором вместо отдельного несвязанного demo.
-- Тесты отказов, соответствующие назначению компонента.
-- Реальные измерения или отчётливо обозначенная симуляция.
+Design only · [Component map](https://github.com/c1cad4/cybOS/blob/main/docs/NEW_COMPONENTS.md) · [License](LICENSE)
